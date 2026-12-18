@@ -1,0 +1,17 @@
+{
+  "name": "RadarIA",
+  "short_name": "RadarIA",
+  "lang": "pt-BR",
+  "start_url": "/pt/",
+  "display": "standalone",
+  "background_color": "#171233",
+  "theme_color": "#171233",
+  "icons": [
+    {
+      "src": "/assets/img/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}

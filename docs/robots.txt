@@ -1,3 +1,4 @@
 User-agent: *
 Allow: /
-Sitemap: https://SEU-DOMINIO.com/sitemap.xml
+
+Sitemap: https://radaria.brightnest.blog/sitemap.xml
